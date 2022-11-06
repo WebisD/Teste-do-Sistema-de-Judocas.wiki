@@ -1,8 +1,8 @@
-# Sistema para Federação Piauiense de Judô Formulário de Casos de Uso
+# Especificação de Casos de Uso
 
 ## 1. DIAGRAMA DE CASOS DE USO
 
-![](images/Diagrama%20de%20Casos%20de%20Uso.PNG3)
+![](images/Diagrama%20de%20Casos%20de%20Uso.PNG)
 
 ## 2.FORMULÁRIO DE CASOS DE USO
 
