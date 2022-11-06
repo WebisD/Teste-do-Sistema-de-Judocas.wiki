@@ -97,8 +97,6 @@ Durante as entrevistas foram encontrados os seguintes Stakeholders:
 
 ### 4.3 Casos de Uso 
 
-<p align="justify">Para melhor detalhamento sobre cada caso de uso como fluxo de eventos e fluxo alternativo, consulte a página de <a href="https://github.com/Zakonildo/Projeto-CC8550-Sistema-de-Judocas/wiki/Casos-de-Uso">Casos de Uso</a>.</p>
-
 * E = Essêncial
 * H = Opcional (Se houver tempo)
 
