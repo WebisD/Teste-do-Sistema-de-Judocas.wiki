@@ -116,7 +116,7 @@ Durante as entrevistas foram encontrados os seguintes Stakeholders:
 | Buscar Entidade | E | 12 | Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ. |
 | Emitir Relatórios | H | 13 | Permite emitir relatórios referentes a Alunos, Professores e Entidades. |
 | Emitir de Carteira de Filiado | H | 14 | Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno). |
-| Relatório de aniversariantes do mês | H | 15 | Permite a emissão de relatório do filiados que aniversariam no mês corrente. |
+| Emitir relatório de aniversariantes do mês | H | 15 | Permite a emissão de relatório do filiados que aniversariam no mês corrente. |
 
 ### 4.4 Aplicações
 
