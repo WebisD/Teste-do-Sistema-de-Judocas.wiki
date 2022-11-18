@@ -2,7 +2,7 @@
 
 ## 1. DIAGRAMA DE CASOS DE USO
 
-![](images/Diagrama%20de%20Casos%20de%20Uso.PNG)
+![](https://raw.githubusercontent.com/WebisD/Teste-do-Sistema-de-Judocas/master/documentos/Casos%20de%20Uso/Diagrama%20de%20Casos%20de%20Uso.PNG)
 
 ## 2.FORMULÁRIO DE CASOS DE USO
 

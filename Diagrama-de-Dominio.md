@@ -1,6 +1,6 @@
 # Diagrama de Dominio
 
-![](images/Diagrama%20de%20Dominio.png)
+![](https://raw.githubusercontent.com/WebisD/Teste-do-Sistema-de-Judocas/master/documentos/Diagrama%20de%20Dominio/Diagrama%20de%20Dominio.png)
 
 ## Observações
 

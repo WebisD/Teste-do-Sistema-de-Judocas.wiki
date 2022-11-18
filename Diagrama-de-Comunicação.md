@@ -1,6 +1,6 @@
 # Diagrama de Comunicação (ou Colaboração)
 
-![](images/Diagrama%20de%20Colaboracoes.png)
+![](https://raw.githubusercontent.com/WebisD/Teste-do-Sistema-de-Judocas/master/documentos/Diagrama%20de%20Colabora%C3%A7%C3%B5es/Diagrama%20de%20Colabora%C3%A7%C3%B5es.png)
 
 # Observação:
 
