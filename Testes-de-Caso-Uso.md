@@ -96,7 +96,7 @@ Teste de caso de uso, com as tabelas de cenários e de decisão
 3. Selecionar a opção "Procurar Aluno".
 4. Após o sistema exibir a tela, o usuário deve:
     - **Verificar** se os campos estão vazios
-    - Preencher no sistema, os dados que ele já sabe sobre o aluno
+    - Preencher, no sistema, os dados que ele já sabe sobre o aluno
     - Selecionar a opção "Buscar"
     - **Verificar** a lista de possiveis alunos que o sistema retornar
     - Selecionar o aluno que está procurando
@@ -129,4 +129,121 @@ Teste de caso de uso, com as tabelas de cenários e de decisão
     - Preencher os dados do aluno no sistema com dados incompletos
 4. **Verificar** o aviso do sistema acerca dos dados incompletos
 5. **Verificar** se o sistema exibiu a tela de "Atualizar Aluno"
+
+
+## 4. E4: Buscar Aluno
+
+### 4.1 Tabela de Cenários
+
+| **Cenário 1** | Fluxo principal |                        |
+|---------------|-----------------|------------------------|
+| **Cenário 2** | Fluxo principal | Fluxo alternativo 4.a  |
+
+### 4.2 Tabela de Decisão
+
+|   Id Cenário   |  1   |  2   |
+|:--------------:|:----:|:----:|
+| Dados do Aluno | Encontrados | Não encontrados |
+| Pós-condição | O sistema retorna uma lista de possíveis alunos | O sistema informa que nenhum  aluno foi encontrado com os dados fornecidos |
+
+### 4.3 Roteiro de Teste
+
+#### 4.3.1 Cenário 1
+
+1. Assegure que já existam alunos cadastrados no sistema, o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Pesquisar Aluno".
+3. Após o sistema exibir a tela, o usuário deve:
+    - **Verificar** se os campos estão vazios
+    - Preencher, no sistema, os dados que ele já sabe sobre o aluno
+    - Selecionar a opção "Buscar"
+4. **Verificar** a lista de possiveis alunos que o sistema retornar
+
+#### 4.3.2 Cenário 2
+
+1. Assegure que já existam alunos cadastrados no sistema, o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Pesquisar Aluno".
+3. Após o sistema exibir a tela, o usuário deve:
+    - **Verificar** se os campos estão vazios
+    - Preencher, no sistema, os dados que ele já sabe sobre o aluno
+    - Selecionar a opção "Buscar"
+4. **Verificar** o aviso do sistema acerca de não ter encontrado nenhum aluno com os dados fornecidos
+
+
+
+## 5. E5: Adicionar Professor
+
+### 5.1 Tabela de Cenários
+
+| **Cenário 1** | Fluxo principal |                        |
+|---------------|-----------------|------------------------|
+| **Cenário 2** | Fluxo principal | Fluxo alternativo 4.4.a |
+| **Cenário 3** | Fluxo Principal | Fluxo alternativo 7.a  |
+| **Cenário 4** | Fluxo Principal | Fluxo alternativo 7.b  |
+
+### 5.2 Tabela de Decisão
+
+|   Id Cenário   | 1 |  2 | 3 | 4 |
+|:---:|:----:|:---:|:---:|:---:|
+| Professor já registrado no sistema como aluno | Sim | Sim | Não | Não | 
+| Dados do Professor | Válidos | Inválidos | Inválidos | Incompletos | 
+| Pós-condição   | Cadastro confirmado. Informa número da carteira de afiliado  | O sistema informa que nenhum  aluno foi encontrado com os dados fornecidos | Erro: Dados inválidos. Solicita correção dos dados | Erro: Dados incompletos. Solicita fornecimento dos dados |
+ 
+ 
+ 
+### 5.3 Roteiro de Teste
+
+
+#### 5.3.1 Cenário 1
+
+1. Assegure que o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Cadastrar Professor".
+3. Após o sistema exibir a tela, o usuário deve:
+    - Selecionar a opção "Buscar Filiado"
+    - **Verificar** se o sistema exibiu a tela de busca de filiados
+    - Preencher os dado do professor no sistema
+    - Selecionar a opção "Buscar"
+    - **Verificar** a lista de possiveis professores retornada pelo sistema
+    - Selecionar o professor desejado
+4. Preencher as Entidades em que o professor ministra aulas
+5. Selecionar a opção "Confirmar Cadastrado"
+**Verificar** a confirmação do sistema acerca do cadastro do professor e o fornecimento do número de filiado
+
+
+#### 5.3.2 Cenário 2
+
+
+1. Assegure que o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Cadastrar Professor".
+3. Após o sistema exibir a tela, o usuário deve:
+    - Selecionar a opção "Buscar Filiado"
+    - **Verificar** se o sistema exibiu a tela de busca de filiados
+    - Preencher os dado do professor no sistema
+    - Selecionar a opção "Buscar"
+4. **Verificar** o aviso informando que o sistema não encontrou nenhum resultado para aquela busca
+5. **Verificar** se o sistema voltou para tela de "Buscar Filiado"
+
+
+#### 5.3.3 Cenário 3
+
+
+1. Assegure que o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Cadastrar Professor".
+3. Após o sistema exibir a tela, o usuário deve:
+    - Preencher, no sistema, os dados do professor com dados inválidos.
+4. Preencher as Entidades em que o professor ministra aulas
+5. Selecionar a opção "Confirmar Cadastrado"
+6. **Verificar** o aviso do sistema acerca dos dados inválidos
+5. **Verificar** se o sistema voltou para tela de "Cadastrar Professores"
+
+#### 5.3.4 Cenário 4
+
+1. Assegure que o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Cadastrar Professor".
+3. Após o sistema exibir a tela, o usuário deve:
+    - Preencher, no sistema, os dados do professor com dados incompletos.
+4. Preencher as Entidades em que o professor ministra aulas
+5. Selecionar a opção "Confirmar Cadastrado"
+6. **Verificar** o aviso do sistema acerca dos dados incompletos
+5. **Verificar** se o sistema voltou para tela de "Cadastrar Professores"
+
 
