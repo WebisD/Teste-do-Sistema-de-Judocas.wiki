@@ -6,6 +6,26 @@
 [home]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki
 [integrantes]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/integrantes#integrantes
 
+### Diagramas 
+
+* [Diagrama de Dominio][dominio]
+* [Diagrama de Classes][classe]
+* [Diagrama Entidade Relacionamento][entidade]
+* [Diagrama de Casos de Uso][use-cases]
+* [Diagrama de Comunicação][comunica]
+
+[dominio]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Diagrama-de-Dominio#diagrama-de-dominio
+[classe]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Diagrama-de-Classes#diagrama-de-classes
+[entidade]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Diagrama-Entidade-Relacionamento#diagrama-entidade-relacionamento
+[use-cases]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Diagrama-de-Casos-de-Uso#diagrama-de-casos-de-uso
+[comunica]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Diagrama-de-Comunica%C3%A7%C3%A3o#diagrama-de-comunica%C3%A7%C3%A3o-ou-colabora%C3%A7%C3%A3o
+
+### Especificação de Casos de Uso
+
+* [Formulário de Casos de Uso][form]
+
+[form]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#2formul%C3%A1rio-de-casos-de-uso
+
 ### Especificação de Requisitos
 
 * [1. Introdução][introducao]
@@ -60,22 +80,10 @@
 [req-fpij]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Especificacao-de-Requisitos#451-fpij-app--requisitos
 [req-n]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Especificacao-de-Requisitos#5-requisitos-n%C3%A3o-funcionais
 
-### Especificação de Casos de Uso
+### Teste de Casos de Uso
 
-* [Formulário de Casos de Uso][form]
+* [Teste de Casos de Uso][e0]
+    * [1. E1 - Adicionar Aluno][e1]
 
-[form]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#2formul%C3%A1rio-de-casos-de-uso
-
-### Diagramas 
-
-* [Diagrama de Dominio][dominio]
-* [Diagrama de Classes][classe]
-* [Diagrama Entidade Relacionamento][entidade]
-* [Diagrama de Casos de Uso][use-cases]
-* [Diagrama de Comunicação][comunica]
-
-[dominio]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Diagrama-de-Dominio#diagrama-de-dominio
-[classe]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Diagrama-de-Classes#diagrama-de-classes
-[entidade]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Diagrama-Entidade-Relacionamento#diagrama-entidade-relacionamento
-[use-cases]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Diagrama-de-Casos-de-Uso#diagrama-de-casos-de-uso
-[comunica]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Diagrama-de-Comunica%C3%A7%C3%A3o#diagrama-de-comunica%C3%A7%C3%A3o-ou-colabora%C3%A7%C3%A3o
+[e0]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso
+[e1]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso#1-e1-adicionar-aluno
