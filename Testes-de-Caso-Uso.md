@@ -186,7 +186,7 @@ Teste de caso de uso, com as tabelas de cenários e de decisão
 |:---:|:----:|:---:|:---:|:---:|
 | Professor já registrado no sistema como aluno | Sim | Sim | Não | Não | 
 | Dados do Professor | Válidos | Inválidos | Inválidos | Incompletos | 
-| Pós-condição   | Cadastro confirmado. Informa número da carteira de afiliado  | O sistema informa que nenhum  aluno foi encontrado com os dados fornecidos | Erro: Dados inválidos. Solicita correção dos dados | Erro: Dados incompletos. Solicita fornecimento dos dados |
+| Pós-condição   | Cadastro confirmado. Informa número da carteira de afiliado  | O sistema informa que nenhum professor foi encontrado com os dados fornecidos | Erro: Dados inválidos. Solicita correção dos dados | Erro: Dados incompletos. Solicita fornecimento dos dados |
  
  
  
@@ -247,3 +247,118 @@ Teste de caso de uso, com as tabelas de cenários e de decisão
 5. **Verificar** se o sistema voltou para tela de "Cadastrar Professores"
 
 
+## 6. E6: Atualizar Professor
+
+
+### 6.1 Tabela de Cenários
+
+| **Cenário 1** | Fluxo principal |                        |
+|---------------|-----------------|------------------------|
+| **Cenário 2** | Fluxo principal | Fluxo alternativo 3.a  |
+| **Cenário 3** | Fluxo principal | Fluxo alternativo 6.a  |
+| **Cenário 4** | Fluxo Principal | Fluxo alternativo 6.b  |
+
+### 6.2 Tabela de Decisão
+
+|   Id Cenário   |  1   |  2   |   3  |   4  |
+|:--------------:|:----:|:----:|:----:|:----:|
+| Nº de Registro do Professor | Informado | Não informado | Informado | Informado |
+| Dados do Professor | Válidos | Válidos | Inválidos | Incompleto |
+| Pós-condição | Atualização confirmada. | O sistema retorna uma lista de possíveis professores | Erro: Dados inválidos. Solicita correção dos dados | Erro: Dados incompletos. Solicita fornecimento dos dados |
+
+
+### 6.3 Roteiro de Teste
+
+#### 6.3.1 Cenário 1
+
+1. Assegure que o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Atualizar Professor".
+3. Após o sistema exibir a tela, o usuário deve:
+    - **Verificar** se os campos estão vazios
+    - Preencher o número de registro do professor a ser atualizado
+    - **Verificar** se o sistema exibiu os dados do professor a ser atualizado
+    - Preencher os novos dados do professor no sistema
+    - Selecionar a opção "Atualizar Dados"
+4. **Verificar** a confirmação do sistema acerca da atualização do professor
+
+
+#### 6.3.2 Cenário 2
+
+
+1. Assegure que o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Atualizar Professor".
+3. Selecionar a opção "Procurar Professor".
+4. Após o sistema exibir a tela, o usuário deve:
+    - **Verificar** se os campos estão vazios
+    - Preencher, no sistema, os dados que ele já sabe sobre o professor
+    - Selecionar a opção "Buscar"
+    - **Verificar** a lista de possiveis professores que o sistema retornar
+    - Selecionar o professor que está procurando
+5. **Verificar** se o sistema exibiu os dados do professor a ser atualizado
+6. Preencher os novos dados do professor no sistema
+7. Selecionar a opção "Atualizar Dados"
+8. **Verificar** a confirmação do sistema acerca da atualização do professor
+
+#### 6.3.3 Cenário 3
+
+1. Assegure que o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Atualizar Professor".
+3. Após o sistema exibir a tela, o usuário deve:
+    - **Verificar** se os campos estão vazios
+    - Preencher o número de registro do professor a ser atualizado
+    - **Verificar** se o sistema exibiu os dados do professor a ser atualizado
+    - Preencher os novos dados do professor no sistema com dados inválidos
+4. **Verificar** o aviso do sistema acerca dos dados inválidos
+5. **Verificar** se o sistema exibiu a tela de "Atualizar Professor"
+
+
+#### 6.3.4 Cenário 4
+
+1. Assegure que o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Atualizar Professor".
+3. Após o sistema exibir a tela, o usuário deve:
+    - **Verificar** se os campos estão vazios
+    - Preencher o número de registro do professor a ser atualizado
+    - **Verificar** se o sistema exibiu os dados do professor a ser atualizado
+    - Preencher os dados do professor no sistema com dados incompletos
+4. **Verificar** o aviso do sistema acerca dos dados incompletos
+5. **Verificar** se o sistema exibiu a tela de "Atualizar Professor"
+
+
+## 8. E8: Buscar Professor
+
+### 8.1 Tabela de Cenários
+
+| **Cenário 1** | Fluxo principal |                        |
+|---------------|-----------------|------------------------|
+| **Cenário 2** | Fluxo principal | Fluxo alternativo 4.a  |
+
+### 8.2 Tabela de Decisão
+
+|   Id Cenário   |  1   |  2   |
+|:--------------:|:----:|:----:|
+| Dados do Professor | Encontrados | Não encontrados |
+| Pós-condição | O sistema retorna uma lista de possíveis professor | O sistema informa que nenhum  professor foi encontrado com os dados fornecidos |
+
+### 8.3 Roteiro de Teste
+
+#### 8.3.1 Cenário 1
+
+1. Assegure que já existam professores cadastrados no sistema, o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Pesquisar Professor".
+3. Após o sistema exibir a tela, o usuário deve:
+    - **Verificar** se os campos estão vazios
+    - Preencher, no sistema, os dados que ele já sabe sobre o professor
+    - Selecionar a opção "Buscar"
+4. **Verificar** a lista de possiveis professores que o sistema retornar
+
+#### 8.3.2 Cenário 2
+
+1. Assegure que já existam professores cadastrados no sistema, o sistema foi iniciado e está na tela principal.
+2. Selecionar a opção "Pesquisar Professor".
+3. Após o sistema exibir a tela, o usuário deve:
+    - **Verificar** se os campos estão vazios
+    - Preencher, no sistema, os dados que ele já sabe sobre o professor
+    - Selecionar a opção "Buscar"
+4. **Verificar** o aviso do sistema acerca de não ter encontrado nenhum professor com os dados fornecidos
+5. **Verificar** se o sistema exibiu a tela de "Buscar Professor"
