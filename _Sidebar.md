@@ -83,7 +83,24 @@
 ### Teste de Casos de Uso
 
 * [Teste de Casos de Uso][e0]
-    * [1. E1 - Adicionar Aluno][e1]
+    * [01.  E1: Adicionar Aluno][e1]
+    * [02.  E2: Atualizar Aluno][e2]
+    * [04.  E4: Buscar Aluno][e4]
+    * [05.  E5: Adicionar Professor][e5]
+    * [06.  E6: Atualizar Professor][e6]
+    * [08.  E8: Buscar Professor][e8]
+    * [09.  E9: Adicionar Entidade][e9]
+    * [10. E10: Atualizar Entidade][e10]
+    * [12. E12: Buscar Entidade][e12]
+
 
 [e0]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso
 [e1]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso#1-e1-adicionar-aluno
+[e2]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso#2-e2-atualizar-aluno
+[e4]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso#4-e4-buscar-aluno
+[e5]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso#5-e5-adicionar-professor
+[e6]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso#6-e6-atualizar-professor
+[e8]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso#8-e8-buscar-professor
+[e9]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso#9-e9-adicionar-entidade
+[e10]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso#9-e9-adicionar-entidade
+[e12]: https://github.com/WebisD/Teste-do-Sistema-de-Judocas/wiki/Testes-de-Caso-Uso#9-e9-adicionar-entidade
